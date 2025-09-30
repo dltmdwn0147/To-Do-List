@@ -2,10 +2,14 @@ import React from 'react';
 
 const Inbox = () => {
     return(
-        <div>
-            관리함 페이지입니다.
+        <div className="flex h-full">
+            <div className='bg-blue-500 h-full w-[10%] justify-center'>
+                관리함
+            </div>
+
+            <div className='bg-gray-500'>
+                2
+            </div>
         </div>
     )
 }
-
-export default Inbox;

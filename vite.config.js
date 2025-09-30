@@ -11,6 +11,10 @@ export default defineConfig({
       "@assets": path.resolve(__dirname, "./src/assets"),
       "@components": path.resolve(__dirname, "./src/components"),
       "@pages": path.resolve(__dirname, "./src/pages"),
+      "@layout" : path.resolve(__dirname, "./src/components/layout"),
+      "@common" : path.resolve(__dirname, "./src/components/common"),
+      "@ui" : path.resolve(__dirname, "./@/components/ui"),
+      "@hooks" : path.resolve(__dirname, "./src/hooks"),
     },
   },
 })
