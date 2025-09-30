@@ -2,8 +2,14 @@ import React from 'react';
 
 const Filter = () => {
     return(
-        <div>
-            필터 페이지입니다.
+        <div className="flex h-full p-2">
+            <div className='flex justify-center h-full w-[10%] text-2xl p-2 font-bold'>
+                필터
+            </div>
+
+            <div className='flex-1 ml-4'>
+                1
+            </div>
         </div>
     )
 }
