@@ -1,6 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 import defaultTheme from 'tailwindcss/defaultTheme';
 import tailwindcssAnimate from 'tailwindcss-animate'; // require -> import 구문으로 변경
+import tailwindScrollbar from 'tailwind-scrollbar';
 
 export default {
   darkMode: ["class"],
@@ -96,5 +97,5 @@ export default {
         }
       }
   },
-  plugins: [tailwindcssAnimate, require("tailwindcss-animate")], // require() 대신 변수 사용
+  plugins: [tailwindcssAnimate, require("tailwindcss-animate"), tailwindScrollbar], // require() 대신 변수 사용
 }
