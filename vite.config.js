@@ -15,6 +15,7 @@ export default defineConfig({
       "@common" : path.resolve(__dirname, "./src/components/common"),
       "@ui" : path.resolve(__dirname, "./@/components/ui"),
       "@hooks" : path.resolve(__dirname, "./src/hooks"),
+      "@charts" : path.resolve(__dirname, "./src/components/charts"),
     },
   },
 })

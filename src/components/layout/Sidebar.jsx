@@ -1,8 +1,6 @@
 import React from 'react';
 import { NavLink } from 'react-router-dom'; // Link 대신 NavLink를 사용하면 활성화 스타일을 주기 편합니다.
 
-import { CgProfile } from "react-icons/cg"; // 프로필 아이콘
-import { IoMdArrowDropdown } from "react-icons/io"; //  프로필 드랍 메뉴 버튼 아이콘
 import { RiInbox2Line } from "react-icons/ri"; // 관리함 아이콘
 import { IoCalendarNumberSharp } from "react-icons/io5"; // 오늘 아이콘
 import { FaCalendarAlt } from "react-icons/fa"; // 다음 아이콘

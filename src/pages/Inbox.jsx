@@ -1,15 +1,19 @@
 import React from 'react';
 
+import Addtodo from '@common/Addtodo'
+
 const Inbox = () => {
     return(
-        <div className="flex h-full">
-            <div className='bg-blue-500 h-full w-[10%] justify-center'>
+        <div className="flex h-full p-2">
+            <div className='flex justify-center h-full w-[10%] text-2xl p-2 font-bold'>
                 관리함
             </div>
 
-            <div className='bg-gray-500'>
-                2
+            <div className='flex-1'>
+                <Addtodo />
             </div>
         </div>
     )
 }
+
+export default Inbox;

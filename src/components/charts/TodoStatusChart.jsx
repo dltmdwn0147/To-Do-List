@@ -1,7 +1,6 @@
 // src/components/charts/TodoStatusChart.tsx
 
 import Chart from 'react-apexcharts';
-// import { ApexOptions } from 'apexcharts';
 
 // 자바스크립트 사용자는 이 줄을 삭제하거나, 
 // 단순히 const options = { ... } 로 작성하면 됩니다.
