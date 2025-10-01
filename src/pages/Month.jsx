@@ -1,6 +1,6 @@
 import React from 'react';
 
-import Todo from "@hooks/Todo"
+import Todo from "@common/Todo"
 
 const Month = () => {
     return(
@@ -9,7 +9,7 @@ const Month = () => {
                 다음
             </div>
 
-            <div className='flex-1 pr-2 ml-4 overflow-y-auto scrollbar-thin'>
+            <div className='flex-1 p-2 pr-2 ml-4 overflow-y-auto scrollbar-thin'>
                 <Todo />
             </div>
         </div>

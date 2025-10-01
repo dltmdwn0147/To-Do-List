@@ -1,5 +1,7 @@
 import React from 'react';
 
+import Addfilter from '@common/Addfilter'
+
 const Filter = () => {
     return(
         <div className="flex h-full p-2">
@@ -8,7 +10,7 @@ const Filter = () => {
             </div>
 
             <div className='flex-1 ml-4'>
-                1
+                <Addfilter />
             </div>
         </div>
     )

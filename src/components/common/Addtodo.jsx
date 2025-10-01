@@ -8,7 +8,7 @@ import {
     AlertDialogHeader,
     AlertDialogTitle,
     AlertDialogTrigger,
-} from "@/components/ui/alert-dialog.jsx"
+} from "@/components/ui/alert-dialog.tsx"
 import {
     Select,
     SelectContent,
@@ -28,8 +28,9 @@ const Addtodo = () => {
                 <AlertDialogTrigger className="flex items-center gap-2 p-2 rounded-lg text-xl"><GoPlus /> 작업 추가</AlertDialogTrigger>
                 <AlertDialogContent>
                     <AlertDialogHeader>
+                        <AlertDialogTitle></AlertDialogTitle>
                         <AlertDialogDescription>
-                            <Input type="email" placeholder="작업 이름" />
+                            <Input type="email" placeholder="작업 이름" className="h-[50px] font-bold placeholder:text-lg"/>
                         </AlertDialogDescription>
                         <AlertDialogDescription>
                             <Input type="email" placeholder="작업 설명" />
