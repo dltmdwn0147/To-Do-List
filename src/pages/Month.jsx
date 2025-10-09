@@ -10,8 +10,8 @@ const Month = () => {
             <div className='flex justify-center h-full w-[10%] text-2xl p-2 font-bold'>
                 다음
             </div>
-            
-            <div className='flex-1 overflow-y-auto scrollbar-thin pr-2'>
+
+            <div className='flex-1 pr-2 ml-4 overflow-y-auto scrollbar-thin'>
                 {month_data.map(dayData => (
                     <div key={dayData.date} className="mb-8"> {/* 각 날짜 섹션 사이에 간격을 줍니다. */}
                         
