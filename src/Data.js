@@ -146,10 +146,20 @@ export const month_data = Array.from({ length: daysInMonth }, (_, i) => {
 });
 
 // 필터 페이지 데이터
-export const filter_data = filters
-    .map(filter => {
-        return {
-            filter_id: filter.filter_id,
-            filter_name: filter.filter_name
-        }
-    })
+export const filter_data = filters.map(filter => {
+    const matchTodo = todos
+        .filter(todo => todo.filter_id === filter.filter_id)
+        .map(todo => {
+            return {
+                ...todo,
+                filter_name: filter.filter_name
+            };
+        });
+
+    return {
+        ...filter,
+        todos: matchTodo
+    };
+});
+
+export const chart_data = 1;
