@@ -1,7 +1,20 @@
 // shadcn의 Command 사용, 검색 기능
-import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList, CommandSeparator, } from "@ui/command.tsx"
+import { Command, 
+        CommandEmpty, 
+        CommandGroup, 
+        CommandInput, 
+        CommandItem, 
+        CommandList, 
+        CommandSeparator 
+        } from "@ui/command.tsx"
 // shadcn의 Dialog 사용, 창 띄우기
-import { Dialog,DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger, } from "@ui/dialog.tsx"
+import { Dialog, 
+        DialogContent, 
+        DialogDescription, 
+        DialogHeader, 
+        DialogTitle, 
+        DialogTrigger, 
+        } from "@ui/dialog.tsx"
 
 
 import { CiSearch } from "react-icons/ci"; //  검색 아이콘

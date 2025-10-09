@@ -9,6 +9,7 @@ import {
     AlertDialogTitle,
     AlertDialogTrigger,
 } from "@ui/alert-dialog.tsx"
+import { Button } from "@ui/button.tsx"
 
 
 const semiProfile = () => {
@@ -50,7 +51,7 @@ const semiProfile = () => {
                     </div>
                     </AlertDialogHeader>
                 <AlertDialogFooter className="mt-2">
-                    <AlertDialogCancel onClick={handleOpenProfile} className='w-full'>닫기</AlertDialogCancel>
+                    <AlertDialogCancel className='w-full'>닫기</AlertDialogCancel>
                 </AlertDialogFooter>
             </AlertDialogContent>
         </AlertDialog>

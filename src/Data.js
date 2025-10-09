@@ -66,7 +66,8 @@ export const inbox_data = todos.map(todo => {
         filter_id: todo.filter_id,
         title: todo.title,
         content: todo.content ? todo.content : null,
-        is_complete: todo.is_completed,
+        // 서로 다른 필드명을 일관된 is_completed로 정규화
+        is_completed: typeof todo.is_completed === 'boolean' ? todo.is_completed : !!todo.is_complete,
         due_date: formattedDate,
         created_at: todo.created_at,
         filter_name: filter ? filter.filter_name : null,
@@ -92,7 +93,7 @@ export const today_data = todos
             filter_id: todo.filter_id,
             title: todo.title,
             content: todo.content ? todo.content : null,
-            is_complete: todo.is_completed,
+            is_completed: typeof todo.is_completed === 'boolean' ? todo.is_completed : !!todo.is_complete,
             due_date: formattedDate,
             created_at: todo.created_at,
             filter_name: filter ? filter.filter_name : null,
