@@ -8,16 +8,16 @@ import {
     AlertDialogHeader,
     AlertDialogTitle,
     AlertDialogTrigger,
-} from "@/components/ui/alert-dialog.tsx"
+} from "@ui/alert-dialog.tsx"
 import {
     Select,
     SelectContent,
     SelectItem,
     SelectTrigger,
     SelectValue,
-} from "@/components/ui/select"
-import { DatePickerDemo } from "@/components/ui/datepicker"
-import { Input } from "@/components/ui/input"
+} from "@ui/select"
+import { DatePickerDemo } from "@ui/datepicker"
+import { Input } from "@ui/input"
 
 import { GoPlus } from "react-icons/go"; //  작업 추가 아이콘
 

@@ -8,8 +8,8 @@ import {
     AlertDialogHeader,
     AlertDialogTitle,
     AlertDialogTrigger,
-} from "@/components/ui/alert-dialog.tsx"
-import { Input } from "@/components/ui/input"
+} from "@ui/alert-dialog.tsx"
+import { Input } from "@ui/input"
 import { GoPlus } from "react-icons/go"; //  필터 추가 아이콘
 
 const Addfilter = () => {

@@ -7,7 +7,7 @@ import {
     DropdownMenuLabel,
     DropdownMenuSeparator,
     DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu"
+} from "@ui/dropdown-menu"
 import {
     AlertDialog,
     AlertDialogAction,
@@ -18,8 +18,8 @@ import {
     AlertDialogHeader,
     AlertDialogTitle,
     AlertDialogTrigger,
-} from "@/components/ui/alert-dialog"
-import { Button } from "@/components/ui/button";
+} from "@ui/alert-dialog"
+import { Button } from "@ui/button";
 
 import { CgProfile } from "react-icons/cg"; // 프로필 아이콘
 import { IoMdArrowDropdown } from "react-icons/io"; //  프로필 드랍 메뉴 버튼 아이콘
