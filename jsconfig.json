@@ -2,9 +2,15 @@
     "compilerOptions": {
         "baseUrl": ".",
         "paths": {
-            "@/*": [
-            "./src/*"
-            ]
+            "@/*": ["./src/*"],
+            "@assets/*": ["./src/assets/*"],
+            "@components/*": ["./src/components/*"],
+            "@pages/*": ["./src/pages/*"],
+            "@layout/*": ["./src/components/layout/*"],
+            "@common/*": ["./src/components/common/*"],
+            "@ui/*": ["./src/components/ui/*"],
+            "@hooks/*": ["./src/hooks/*"],
+            "@charts/*": ["./src/components/charts/*"]
         }
     },
     "include": ["src"]

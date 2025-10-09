@@ -20,9 +20,15 @@
         /* --- 이 부분이 추가되었습니다 --- */
         "baseUrl": ".",
         "paths": {
-            "@/*": [
-            "./src/*"
-            ]
+            "@/*": ["./src/*"],
+            "@assets/*": ["./src/assets/*"],
+            "@components/*": ["./src/components/*"],
+            "@pages/*": ["./src/pages/*"],
+            "@layout/*": ["./src/components/layout/*"],
+            "@common/*": ["./src/components/common/*"],
+            "@ui/*": ["./src/components/ui/*"],
+            "@hooks/*": ["./src/hooks/*"],
+            "@charts/*": ["./src/components/charts/*"]
         }
     },
     /* --- 이 부분은 "src" 하나만 남기고 정리했습니다 --- */
