@@ -47,7 +47,7 @@ export const todos = [
     },
     {
         todo_id: 4,
-        filter_id: 4,
+        filter_id: 2,
         title: "교수님 메일 드리기",
         content : "연구실",
         is_completed: false,
@@ -67,7 +67,7 @@ export const inbox_data = todos.map(todo => {
         title: todo.title,
         content: todo.content ? todo.content : null,
         // 서로 다른 필드명을 일관된 is_completed로 정규화
-        is_completed: typeof todo.is_completed === 'boolean' ? todo.is_completed : !!todo.is_complete,
+        is_completed: typeof todo.is_completed === 'boolean' ? todo.is_completed : !!todo.is_completed,
         due_date: formattedDate,
         created_at: todo.created_at,
         filter_name: filter ? filter.filter_name : null,
@@ -93,7 +93,7 @@ export const today_data = todos
             filter_id: todo.filter_id,
             title: todo.title,
             content: todo.content ? todo.content : null,
-            is_completed: typeof todo.is_completed === 'boolean' ? todo.is_completed : !!todo.is_complete,
+            is_completed: typeof todo.is_completed === 'boolean' ? todo.is_completed : !!todo.is_completed,
             due_date: formattedDate,
             created_at: todo.created_at,
             filter_name: filter ? filter.filter_name : null,

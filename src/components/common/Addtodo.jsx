@@ -41,7 +41,7 @@ const Addtodo = () => {
                         <DatePickerDemo />
                         <Select>
                             <SelectTrigger className="w-[90px]">
-                                <SelectValue placeholder="Theme" />
+                                <SelectValue placeholder="필터" />
                             </SelectTrigger>
                             <SelectContent>
                                 <SelectItem value="light">대학교</SelectItem>
