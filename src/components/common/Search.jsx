@@ -6,15 +6,12 @@ import { Command,
         CommandItem, 
         CommandList, 
         CommandSeparator 
-        } from "@ui/command"
+} from "@ui/command"
 // shadcn의 Dialog 사용, 창 띄우기
 import { Dialog, 
-        DialogContent, 
-        DialogDescription, 
-        DialogHeader, 
-        DialogTitle, 
+        DialogContent,
         DialogTrigger, 
-        } from "@ui/dialog"
+} from "@ui/dialog"
 
 
 import { CiSearch } from "react-icons/ci"; //  검색 아이콘
