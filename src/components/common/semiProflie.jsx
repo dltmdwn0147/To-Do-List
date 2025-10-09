@@ -8,7 +8,7 @@ import {
     AlertDialogHeader,
     AlertDialogTitle,
     AlertDialogTrigger,
-} from "@ui/alert-dialog"
+} from "@ui/alert-dialog.tsx"
 
 
 const semiProfile = () => {

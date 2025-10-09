@@ -9,7 +9,7 @@ import {
     AlertDialogTitle,
     AlertDialogTrigger,
 } from "@ui/alert-dialog.tsx"
-import { Input } from "@ui/input"
+import { Input } from "@ui/input.tsx"
 import { GoPlus } from "react-icons/go"; //  필터 추가 아이콘
 
 const Addfilter = () => {

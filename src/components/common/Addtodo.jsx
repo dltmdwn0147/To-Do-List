@@ -15,9 +15,9 @@ import {
     SelectItem,
     SelectTrigger,
     SelectValue,
-} from "@ui/select"
-import { DatePickerDemo } from "@ui/datepicker"
-import { Input } from "@ui/input"
+} from "@ui/select.tsx"
+import { DatePickerDemo } from "@ui/datepicker.jsx"
+import { Input } from "@ui/input.tsx"
 
 import { GoPlus } from "react-icons/go"; //  작업 추가 아이콘
 
