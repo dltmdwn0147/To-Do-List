@@ -45,6 +45,15 @@ export const todos = [
         due_date: "2025-10-04",
         created_at: "2025-10-03",
     },
+    {
+        todo_id: 4,
+        filter_id: 4,
+        title: "교수님 메일 드리기",
+        content : "연구실",
+        is_completed: false,
+        due_date: "2025-10-08",
+        created_at: "2025-10-07",
+    },
 ]
 
 // 관리함 페이지 데이터
@@ -95,7 +104,7 @@ const today = new Date();  // 현재 날짜 및 시간
 const year = today.getFullYear();  // 현재 년도
 const monthIndex = today.getMonth(); // 현재 월(0-indexed)
 
-// 다음 달의 0번째 날짜를 구하면 이번 달의 마지막 날짜가 됩니다. (자주 사용하는 트릭)
+// 다음 달의 0번째 날짜를 구하면 이번 달의 마지막 날짜가 됩니다.
 const daysInMonth = new Date(year, monthIndex + 1, 0).getDate();
 
 // 결과 예시: { "2025-10-04": [{...}], "2025-10-05": [{...}] }

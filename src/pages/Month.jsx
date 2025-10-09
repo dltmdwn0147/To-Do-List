@@ -1,51 +1,9 @@
 import React from 'react';
+import { month_data } from '../Data'
 
 import Todo from "@common/Todo"
 
 const Month = () => {
-    const todolist = [
-        {
-            todo_id: 1,
-            todoName: "할 일 이름 1",
-            todoText: "할 일 설명 1",
-            todoDate: "2025. 10. 1.",
-            todoFilter: "대학교",
-            is_Completed: false
-        },
-        {
-            todo_id: 2,
-            todoName: "할 일 이름 2",
-            todoText: "할 일 설명 2",
-            todoDate: "2025. 10. 2.",
-            todoFilter: "대학교",
-            is_Completed: false
-        },
-        {
-            todo_id: 3,
-            todoName: "할 일 이름 3",
-            todoText: "할 일 설명 3",
-            todoDate: "2025. 10. 2.",
-            todoFilter: "대학교",
-            is_Completed: false
-        },
-        {
-            todo_id: 4,
-            todoName: "할 일 이름 4",
-            todoText: "할 일 설명 4",
-            todoDate: "2025. 10. 3.",
-            todoFilter: "대학교",
-            is_Completed: false
-        },
-        {
-            todo_id: 5,
-            todoName: "할 일 이름 5",
-            todoText: "할 일 설명 5",
-            todoDate: "2025. 10. 5.",
-            todoFilter: "대학교",
-            is_Completed: false
-        }
-    ]
-
     const getLastDayOfCurrentMonth = () => {
         const today = new Date();
         const year = today.getFullYear();
@@ -66,7 +24,7 @@ const Month = () => {
             </div>
 
             <div className='flex-1 p-2 pr-2 ml-4 overflow-y-auto scrollbar-thin'>
-                <Todo />
+                <Todo data={month_data}/>
             </div>
         </div>
     )
