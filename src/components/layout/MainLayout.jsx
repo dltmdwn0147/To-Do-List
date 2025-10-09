@@ -18,7 +18,7 @@ const MainLayout = () => {
             <div className="w-1/6 bg-shite shodow-md border-r-2">
                 <Sidebar />
             </div>
-            <div className="absolute z-index ml-2 mb-2 bottom-0"><Completed /></div>
+            {/* <div className="absolute z-index ml-2 mb-2 bottom-0"><Completed /></div> */}
 
             <div className='flex-1 flex flex-col'>
                 <header className='bg-white shadow-sm p-4'>
