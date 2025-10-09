@@ -6,7 +6,7 @@ import { Command,
         CommandItem, 
         CommandList, 
         CommandSeparator 
-        } from "@ui/command.tsx"
+        } from "@ui/command"
 // shadcn의 Dialog 사용, 창 띄우기
 import { Dialog, 
         DialogContent, 
@@ -14,7 +14,7 @@ import { Dialog,
         DialogHeader, 
         DialogTitle, 
         DialogTrigger, 
-        } from "@ui/dialog.tsx"
+        } from "@ui/dialog"
 
 
 import { CiSearch } from "react-icons/ci"; //  검색 아이콘
