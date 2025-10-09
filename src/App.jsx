@@ -14,10 +14,10 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route index path="/" element={<Login />}></Route>
+        {/* <Route index path="/" element={<Login />}></Route> */}
 
         <Route element={<MainLayout />}>
-          <Route index path="/inbox" element={<Inbox />}></Route>
+          <Route index path="/" element={<Inbox />}></Route>
           <Route index path="/today" element={<Today />}></Route>
           <Route index path="/month" element={<Month />}></Route>
           <Route index path="/filter" element={<Filter />}></Route>

@@ -26,7 +26,7 @@ const Sidebar = () => {
                 <Profile />
                 <Addtodo />
                 <Search />
-                <NavLink to="/inbox" style={({ isActive }) => (isActive ? activeStyle : undefined)} className="flex items-center gap-2 p-2 rounded-lg text-xl"><RiInbox2Line />관리함</NavLink>
+                <NavLink to="/" style={({ isActive }) => (isActive ? activeStyle : undefined)} className="flex items-center gap-2 p-2 rounded-lg text-xl"><RiInbox2Line />관리함</NavLink>
                 <NavLink to="/today" style={({ isActive }) => (isActive ? activeStyle : undefined)} className="flex items-center gap-2 p-2 rounded-lg text-xl"><IoCalendarNumberSharp />오늘</NavLink>
                 <NavLink to="/month" style={({ isActive }) => (isActive ? activeStyle : undefined)} className="flex items-center gap-2 p-2 rounded-lg text-xl"><FaCalendarAlt />다음</NavLink>
                 <NavLink to="/filter" style={({ isActive }) => (isActive ? activeStyle : undefined)} className="flex items-center gap-2 p-2 rounded-lg text-xl"><MdKeyboardCommandKey />필터</NavLink>
