@@ -15,6 +15,11 @@ export const filters = [
         filter_name: "개인 일정",
         created_at: "2025-10-02",
     },
+    {
+        filter_id: 4,
+        filter_name: "약속",
+        created_at: "2025-10-08",
+    },
 ]
 // 할 일 데이터
 export const todos = [
@@ -23,7 +28,7 @@ export const todos = [
         filter_id: 1,
         title: "캡스톤 디자인 회로 설계",
         content : "23동 연구실",
-        is_complete: false,
+        is_complete: true,
         due_date: "2025-10-05",
         created_at: "2025-10-01",
     },
@@ -53,6 +58,15 @@ export const todos = [
         is_completed: false,
         due_date: "2025-10-08",
         created_at: "2025-10-07",
+    },
+    {
+        todo_id: 5,
+        filter_id: 3,
+        title: "집으로 주문한 책상 체크하기",
+        content : "본가",
+        is_completed: true,
+        due_date: "2025-10-09",
+        created_at: "2025-10-08",
     },
 ]
 
@@ -162,4 +176,17 @@ export const filter_data = filters.map(filter => {
     };
 });
 
-export const chart_data = 1;
+export const chart_data = filters.map(filter => {
+    const todosForFilter = todos.filter(todo => todo.filter_id === filter.filter_id);
+    
+    const completedTodos = todosForFilter.filter(todo => todo.is_complete || todo.is_completed);
+
+    const completionRate = todosForFilter.length > 0
+        ? (completedTodos.length / todosForFilter.length) * 100
+        : 0;
+
+    return {
+        name: filter.filter_name,
+        rate: Math.round(completionRate)
+    };
+});
